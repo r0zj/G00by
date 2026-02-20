@@ -1,1 +1,182 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
 
+designed using localmaze gui creator
+]=]
+
+-- Instances: 14 | Scripts: 3 | Modules: 0 | Tags: 0
+local LMG2L = {};
+
+-- Players.huntermeme123.PlayerGui.ScreenGui
+LMG2L["ScreenGui_1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+LMG2L["ScreenGui_1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame
+LMG2L["Frame_2"] = Instance.new("Frame", LMG2L["ScreenGui_1"]);
+LMG2L["Frame_2"]["BorderSizePixel"] = 0;
+LMG2L["Frame_2"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["Frame_2"]["Size"] = UDim2.new(0, 260, 0, 130);
+LMG2L["Frame_2"]["Position"] = UDim2.new(0, 246, 0, 86);
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.UICorner
+LMG2L["UICorner_3"] = Instance.new("UICorner", LMG2L["Frame_2"]);
+
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextButton2
+LMG2L["TextButton2_4"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton2_4"]["BorderSizePixel"] = 0;
+LMG2L["TextButton2_4"]["TextColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["TextButton2_4"]["BackgroundColor3"] = Color3.fromRGB(131, 0, 0);
+LMG2L["TextButton2_4"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.SemiBold, Enum.FontStyle.Normal);
+LMG2L["TextButton2_4"]["Size"] = UDim2.new(0, 124, 0, 26);
+LMG2L["TextButton2_4"]["Text"] = [[clear]];
+LMG2L["TextButton2_4"]["Name"] = [[TextButton2]];
+LMG2L["TextButton2_4"]["Position"] = UDim2.new(0, 132, 0, 98);
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextButton2.UICorner
+LMG2L["UICorner_5"] = Instance.new("UICorner", LMG2L["TextButton2_4"]);
+
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextButton2.LocalScript
+LMG2L["LocalScript_6"] = Instance.new("LocalScript", LMG2L["TextButton2_4"]);
+
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.ImageLabel
+LMG2L["ImageLabel_7"] = Instance.new("ImageLabel", LMG2L["Frame_2"]);
+LMG2L["ImageLabel_7"]["BorderSizePixel"] = 0;
+LMG2L["ImageLabel_7"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- LMG2L["ImageLabel_7"]["ImageContent"] = ;
+LMG2L["ImageLabel_7"]["Image"] = [[rbxassetid://96380425588575]];
+LMG2L["ImageLabel_7"]["Size"] = UDim2.new(0, 22, 0, 20);
+LMG2L["ImageLabel_7"]["Position"] = UDim2.new(0, 4, 0, -8);
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextButton
+LMG2L["TextButton_8"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton_8"]["BorderSizePixel"] = 0;
+LMG2L["TextButton_8"]["TextColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["TextButton_8"]["BackgroundColor3"] = Color3.fromRGB(131, 0, 0);
+LMG2L["TextButton_8"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.SemiBold, Enum.FontStyle.Normal);
+LMG2L["TextButton_8"]["Size"] = UDim2.new(0, 124, 0, 26);
+LMG2L["TextButton_8"]["Text"] = [[execute]];
+LMG2L["TextButton_8"]["Position"] = UDim2.new(0, 4, 0, 98);
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextButton.UICorner
+LMG2L["UICorner_9"] = Instance.new("UICorner", LMG2L["TextButton_8"]);
+
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextButton.LocalScript
+LMG2L["LocalScript_a"] = Instance.new("LocalScript", LMG2L["TextButton_8"]);
+
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextLabel
+LMG2L["TextLabel_b"] = Instance.new("TextLabel", LMG2L["Frame_2"]);
+LMG2L["TextLabel_b"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel_b"]["TextSize"] = 10;
+LMG2L["TextLabel_b"]["BackgroundColor3"] = Color3.fromRGB(131, 0, 0);
+LMG2L["TextLabel_b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.SemiBold, Enum.FontStyle.Normal);
+LMG2L["TextLabel_b"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["TextLabel_b"]["Size"] = UDim2.new(0, 260, 0, 28);
+LMG2L["TextLabel_b"]["Text"] = [[g00byd0lan backdoor executor]];
+LMG2L["TextLabel_b"]["Position"] = UDim2.new(0, 0, 0, -12);
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextBox
+LMG2L["TextBox_c"] = Instance.new("TextBox", LMG2L["Frame_2"]);
+LMG2L["TextBox_c"]["BorderSizePixel"] = 0;
+LMG2L["TextBox_c"]["TextSize"] = 20;
+LMG2L["TextBox_c"]["TextColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["TextBox_c"]["BackgroundColor3"] = Color3.fromRGB(105, 0, 0);
+LMG2L["TextBox_c"]["FontFace"] = Font.new([[rbxasset://fonts/families/HighwayGothic.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextBox_c"]["Size"] = UDim2.new(0, 252, 0, 76);
+LMG2L["TextBox_c"]["Position"] = UDim2.new(0, 4, 0, 18);
+LMG2L["TextBox_c"]["Text"] = [[require here or code]];
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.ImageLabel2
+LMG2L["ImageLabel2_d"] = Instance.new("ImageLabel", LMG2L["Frame_2"]);
+LMG2L["ImageLabel2_d"]["BorderSizePixel"] = 0;
+LMG2L["ImageLabel2_d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- LMG2L["ImageLabel2_d"]["ImageContent"] = ;
+LMG2L["ImageLabel2_d"]["Image"] = [[rbxassetid://100091122003498]];
+LMG2L["ImageLabel2_d"]["Size"] = UDim2.new(0, 46, 0, 28);
+LMG2L["ImageLabel2_d"]["BackgroundTransparency"] = 1;
+LMG2L["ImageLabel2_d"]["Name"] = [[ImageLabel2]];
+LMG2L["ImageLabel2_d"]["Position"] = UDim2.new(0, 220, 0, -12);
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.LocalScript
+LMG2L["LocalScript_e"] = Instance.new("LocalScript", LMG2L["Frame_2"]);
+
+
+
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextButton2.LocalScript
+local function C_6()
+	local script = LMG2L["LocalScript_6"];
+	local box = script.Parent.Parent.TextBox	
+	local button = script.Parent	
+	button.MouseButton1Click:Connect(function()	
+	 box.Text = ""	
+	end)	
+end;
+task.spawn(C_6);
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_a()
+	local script = LMG2L["LocalScript_a"];
+	local rs = game:GetService("ReplicatedStorage")	
+	local code = script.Parent.Parent:WaitForChild("TextBox").Text	
+	local button = script.Parent	
+	local ese = script.Parent.Parent.Parent:WaitForChild("backdoor exe")	
+	button.MouseButton1Click:Connect(function()	
+	 local box = ese:WaitForChild("TextBox")	
+	 local code = ese:WaitForChild("TextBox").Text	
+	
+	 if code == "" or code == "-- Ready to execute" then	
+	  return	
+	 end	
+	
+	 local rs = game:GetService("ReplicatedStorage")	
+	 local backdoor = rs:FindFirstChild("RemoteEvent")	
+	
+	 local success = false	
+	 if backdoor and backdoor:IsA("RemoteEvent") then	
+	  success = pcall(function()	
+	   backdoor:FireServer(code)	
+	  end)	
+	 end	
+	
+	 if not success then	
+	  for _, v in pairs(rs:GetChildren()) do	
+	   if v:IsA("RemoteEvent") then	
+	    task.spawn(function()	
+	     v:FireServer(code)	
+	    end)	
+	   end	
+	  end	
+	 end	
+	end)	
+end;
+task.spawn(C_a);
+-- Players.huntermeme123.PlayerGui.ScreenGui.Frame.LocalScript
+local function C_e()
+	local script = LMG2L["LocalScript_e"];
+	script.Parent.Active = true	
+	script.Parent.Draggable = true	
+end;
+task.spawn(C_e);
+
+return LMG2L["ScreenGui_1"], require;
